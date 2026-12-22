@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e17,50:0f1729,100:0a0e17&height=150&section=header&text=NAITIK%20SONI&fontSize=42&fontColor=00ffcc&fontAlignY=45&desc=computer_vision_engineer.py&descAlignY=68&descColor=6b8cae&descAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e17,50:0f1729,100:0a0e17&height=150&section=header&text=NAITIK%20SONI&fontSize=42&fontColor=00ffcc&fontAlignY=45&desc=python_developer.py&descAlignY=68&descColor=6b8cae&descAlign=50"/>
 
 </div>
 
@@ -8,92 +8,49 @@
 $ whoami --verbose
 
 > Naitik Soni · Ahmedabad, IN
-> role      : Computer Vision Engineer, 2+ yrs in development
-> employer  : Silver Touch Technologies
-> mission   : teach machines to detect, track, and read the world correctly
+> role      : Python Developer · Computer Vision · Document AI / OCR
+> exp       : 3 yrs hands-on R&D at Silver Touch Technologies
+> mission   : turn slow, manual work into automated Python systems
+> open to   : startups & product teams, remote or India
 ```
 
 <br>
 
-## `>_` detection_output.log
+## `>_` projects
 
-Running a scan on my own skillset. Confidence scores below aren't decorative — they're roughly how deep each one actually goes.
-
-```
-$ python detect_skills.py --input naitik_soni --conf 0.25
-
-Detections:
-  yolov8_object_detection      ●●●●●●●●●●●●●●●●●●●●  96%
-  multi_object_tracking        ●●●●●●●●●●●●●●●●●●●○  93%
-  face_recognition_pipelines   ●●●●●●●●●●●●●●●●●●●○  92%
-  ocr_document_ai              ●●●●●●●●●●●●●●●●●●○○  89%
-  kalman_filtering             ●●●●●●●●●●●●●●●●●●○○  85%
-  fastapi_backend_systems      ●●●●●●●●●●●●●●●●●○○○  84%
-  visual_slam                  ●○○○○○○○○○○○○○○○○○○○  5%  [in progress]
-
-7 objects detected. inference time: 2 years, 0 hallucinations.
-```
-
-<br>
-
-## `>_` beyond_the_badges.trace
-
-Anyone can `import ultralytics`. This is the layer most profiles skip — the motion-estimation and tracking theory built from first principles, not just called via a library.
-
-```
-[TRACE] optical_flow      : Lucas-Kanade · FlowNet · FlowNet2.0 · PWC-Net · RAFT
-[TRACE] filtering         : Kalman Filter · Hungarian Algorithm
-[TRACE] mot_algorithms    : KCF · SORT · DeepSORT · ByteTrack · BoT-SORT
-[TRACE] feature_detection : Harris Corners · SIFT · ORB · KLT
-
-[NOTE]  SORT tracker rebuilt from scratch (filterpy + scipy) on synthetic
-        video — not to get a tracker working, but to study *why* trackers
-        fragment under occlusion.
-```
-
-<br>
-
-## `>_` featured_build — retail_footfall_analytics
-
-```
- ┌───────────┐     ┌─────────────┐     ┌──────────────┐     ┌───────────────┐     ┌────────────┐
- │  Frame In │ ───▶│ YOLOv8      │ ───▶│  BoT-SORT    │ ───▶│ Line-Crossing │ ───▶│ CSV Report │
- │  (stream) │     │ Detection   │     │  Tracking    │     │ + Hourly Agg. │     │  Output    │
- └───────────┘     └─────────────┘     └──────────────┘     └───────────────┘     └────────────┘
-```
-
-Architected around a `FrameContext` dataclass and a `Stage` abstract-base pattern, so detection, tracking, and counting stay decoupled and independently testable — not a demo script bolted together. Outputs traffic-classified CSV reports ready for downstream analysis.
+| project | how it works | highlights |
+|---|---|---|
+| 🧍 [**Retail Footfall Analytics**](https://github.com/Naitik-Soni/Retail-Footfall-Analytics) | `YOLOv8 → BoT-SORT → line-crossing → CSV` | config-driven pipeline, hourly reports, Plotly dashboard |
+| 🎯 [**Smart Attendance System**](https://github.com/Naitik-Soni/Smart-Attendance-System) | `RetinaFace → ArcFace → FastAPI` | designed HLD, LLD and DB schema, split into two services |
+| ✋ [**Hand Cricket Runs Counter**](https://github.com/Naitik-Soni/Hand-cricket-runs-counter) | `MediaPipe → neural network` | ~98.6% validation accuracy · [demo video](https://www.youtube.com/watch?v=Auu9x8YpsQE) |
 
 <br>
 
 ## `>_` git_log --experience
 
 ```
-commit  2024-07  Junior Programmer @ Silver Touch Technologies
-Author: Naitik Soni
-        - built production OCR pipeline (Tesseract / DocTR / Docling / PaddleOCR benchmarked)
-        - cut per-doc processing: up to 1hr manual -> 4 pages/min, zero manual correction
-        - SIFT + histogram equalization preprocessing for degraded, noisy scans
-        - fine-tuned YOLOv8 for signature detection, killed a 100% manual bottleneck
+2024-07  Programmer (Computer Vision & AI R&D) @ Silver Touch Technologies
 
-commit  2024-01  Software Trainee Engineer @ Silver Touch Technologies
-Author: Naitik Soni
-        - built Python RPA bot, removed hours/week of manual workflow effort
-        - owned full data pipeline (collect -> label -> train) for a self-driving
-          car prototype, >90% accuracy in simulation
+    Document OCR
+      - led 1+ year of R&D comparing Tesseract, DocTR, Docling and LLM/VLM APIs
+      - built a DocTR + Docling pipeline, then moved extraction to a VLM API
+      - internal testing: 200+ documents/day, ~4 pages/min, zero manual correction
+      - designed an algorithm to fix OCR tables with wrongly merged or split cells
+      - detected hand-circled answers on forms
+      - fine-tuned YOLOv8 to detect signatures
+
+    Data migration
+      - led the automated move of a client's data from a messy old system
+        to a new one, using Python workflows
+
+2024-01  Software Trainee Engineer @ Silver Touch Technologies
+
+      - built a Python RPA bot that automated a weekly manual workflow
+      - owned the data pipeline (collect -> label -> train) for a simple
+        self-driving car prototype, 90%+ accuracy in simulation
 ```
 
-<br>
-
-## `>_` shipped_projects
-
-| build | pipeline | result |
-|---|---|---|
-| 🧍 [**Retail Footfall Analytics**](https://github.com/Naitik-Soni/People-Analytics) | `YOLOv8 → BoT-SORT → line-crossing → CSV` | modular, production-style architecture |
-| 🎯 [**Multi-Tenant Attendance System**](https://github.com/Naitik-Soni/Smart-Attendance-System) | `RetinaFace → ArcFace → FastAPI` | full HLD/LLD, multi-tenant isolation |
-| 📄 **Document OCR Pipeline** | `PaddleOCR / DocTR / Docling → structured output` | 4 pages/min, zero manual correction |
-| ✍️ **Signature Detection** | `YOLOv8 fine-tune` | replaced a 100% manual bottleneck |
-| ✋ [**Hand Cricket Runs Counter**](https://github.com/Naitik-Soni/Hand-cricket-runs-counter) | `MediaPipe → custom NN` | 98.6% accuracy, loss 0.05 |
+*Company work is private, so there is no code link for it.*
 
 <br>
 
@@ -101,45 +58,27 @@ Author: Naitik Soni
 
 <div align="center">
 
-![OpenCV](https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=00ffcc)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge&logo=yolo&logoColor=00ffcc)
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00ffcc)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=00ffcc)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ffcc)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00ffcc)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00ffcc)
+![OpenCV](https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=00ffcc)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge&logo=yolo&logoColor=00ffcc)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-000000?style=for-the-badge&logoColor=00ffcc)
 
 </div>
 
-<br>
-
-## `>_` next_target.log
-
 ```
-[QUEUE] video_analytics
-[QUEUE] surveillance_systems
-[QUEUE] drone_perception
-[QUEUE] autonomous_vehicle_perception
-[LEARNING_PATH] multi-camera tracking -> re-identification -> visual SLAM
+ocr / documents : DocTR · Docling · Tesseract · PaddleOCR · LLM/VLM APIs
+vision          : object detection · tracking (BoT-SORT) · face recognition · MediaPipe
+data            : NumPy · Pandas · Plotly
 ```
 
 <br>
-
-<div align="center">
-
-<img src="profile-summary-card-output/vue/1-repos-per-language.svg"/>
-<img src="profile-summary-card-output/vue/2-most-commit-language.svg"/>
-<!-- <img src="profile-summary-card-output/vue/3-stats.svg"/> -->
-<img src="profile-summary-card-output/vue/4-productive-time.svg"/>
-
-</div>
 
 ```bash
 $ contact --naitik
 
+> website   : naitik-soni.github.io
 > linkedin  : linkedin.com/in/naitiktsoni
-> github    : github.com/Naitik-Soni
 > email     : naitiksoni1705@gmail.com
 ```
 
